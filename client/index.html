@@ -1,0 +1,61 @@
+<!-- client/index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dashboard Notifications Push</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			padding: 20px;
+			background: #f0f2f5;
+		}
+
+		h1 {
+			text-align: center;
+			color: #333;
+		}
+
+		#notifications {
+			max-width: 400px;
+			margin: 0 auto;
+		}
+
+		.toast {
+			background: #fff;
+			border-left: 5px solid #28a745;
+			padding: 15px;
+			margin-bottom: 10px;
+			box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+			border-radius: 4px;
+			animation: slideIn 0.3s ease-out;
+			font-weight: bold;
+		}
+
+		@keyframes slideIn {
+			from {
+				transform: translateX(100%);
+				opacity: 0;
+			}
+
+			to {
+				transform: translateX(0);
+				opacity: 1;
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<h1>Notifications Push</h1>
+
+	<div id="notifications"></div>
+
+	<script src="/socket.io/socket.io.js"></script>
+	<script src="./app.js"></script>
+</body>
+
+</html>
